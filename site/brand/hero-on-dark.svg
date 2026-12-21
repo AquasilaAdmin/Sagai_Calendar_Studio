@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600" role="img" aria-labelledby="hr-t hr-d" font-family="Calibri, Carlito, Arial, sans-serif">
+<title id="hr-t">Sagai: four disciplines, one engagement, on a dark background</title>
+<desc id="hr-d">Four overlapping circles for Strategy, Architecture, Governance and AI meet around a centre marked Sagai, engagement.</desc>
+<defs>
+<radialGradient id="shine" cx="34%" cy="28%" r="62%"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".5"/><stop offset=".5" stop-color="#FFFFFF" stop-opacity=".1"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/></radialGradient>
+<radialGradient id="shade" cx="38%" cy="32%" r="80%"><stop offset=".5" stop-color="#0F2233" stop-opacity="0"/><stop offset="1" stop-color="#0F2233" stop-opacity=".38"/></radialGradient>
+<marker id="arr" markerWidth="10" markerHeight="10" refX="7" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0 L10 5 L0 10 Z" style="fill:var(--on-pillar,#fff)" fill-opacity=".85"/></marker>
+<filter id="hb" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4"/></filter>
+</defs>
+<g class="c c-s"><circle cx="255" cy="255" r="120" fill-opacity=".86" style="fill:var(--strategy,#2457A6)"/><circle cx="255" cy="255" r="120" fill="url(#shine)"/><circle cx="255" cy="255" r="120" fill="url(#shade)"/><ellipse cx="207" cy="177" rx="30" ry="14" transform="rotate(-38 207 177)" fill="#FFFFFF" fill-opacity=".5" filter="url(#hb)"/><circle cx="255" cy="255" r="119" fill="none" stroke="#FFFFFF" stroke-opacity=".28" stroke-width="2"/><text x="200" y="210" text-anchor="middle" font-size="15" font-weight="600" style="fill:var(--on-pillar,#fff)">Direction</text></g>
+<g class="c c-a"><circle cx="345" cy="255" r="120" fill-opacity=".86" style="fill:var(--architecture,#0F7A74)"/><circle cx="345" cy="255" r="120" fill="url(#shine)"/><circle cx="345" cy="255" r="120" fill="url(#shade)"/><ellipse cx="297" cy="177" rx="30" ry="14" transform="rotate(-38 297 177)" fill="#FFFFFF" fill-opacity=".5" filter="url(#hb)"/><circle cx="345" cy="255" r="119" fill="none" stroke="#FFFFFF" stroke-opacity=".28" stroke-width="2"/><text x="400" y="210" text-anchor="middle" font-size="15" font-weight="600" style="fill:var(--on-pillar,#fff)">Structure</text></g>
+<g class="c c-g"><circle cx="345" cy="345" r="120" fill-opacity=".86" style="fill:var(--governance,#E3A62F)"/><circle cx="345" cy="345" r="120" fill="url(#shine)"/><circle cx="345" cy="345" r="120" fill="url(#shade)"/><ellipse cx="297" cy="267" rx="30" ry="14" transform="rotate(-38 297 267)" fill="#FFFFFF" fill-opacity=".5" filter="url(#hb)"/><circle cx="345" cy="345" r="119" fill="none" stroke="#FFFFFF" stroke-opacity=".28" stroke-width="2"/><text x="400" y="405" text-anchor="middle" font-size="15" font-weight="600" fill="#0F2233">Oversight</text></g>
+<g class="c c-i"><circle cx="255" cy="345" r="120" fill-opacity=".86" style="fill:var(--ai,#B93A66)"/><circle cx="255" cy="345" r="120" fill="url(#shine)"/><circle cx="255" cy="345" r="120" fill="url(#shade)"/><ellipse cx="207" cy="267" rx="30" ry="14" transform="rotate(-38 207 267)" fill="#FFFFFF" fill-opacity=".5" filter="url(#hb)"/><circle cx="255" cy="345" r="119" fill="none" stroke="#FFFFFF" stroke-opacity=".28" stroke-width="2"/><text x="200" y="405" text-anchor="middle" font-size="15" font-weight="600" style="fill:var(--on-pillar,#fff)">Capability</text></g>
+<g class="late" fill="none" stroke-width="4" stroke-linecap="round" stroke-opacity=".8" style="stroke:var(--on-pillar,#fff)">
+<path d="M206.2 98.8 A222 222 0 0 1 393.8 98.8" marker-end="url(#arr)"/>
+<path d="M501.2 206.2 A222 222 0 0 1 501.2 393.8" marker-end="url(#arr)"/>
+<path d="M393.8 501.2 A222 222 0 0 1 206.2 501.2" marker-end="url(#arr)"/>
+<path d="M98.8 393.8 A222 222 0 0 1 98.8 206.2" marker-end="url(#arr)"/>
+</g>
+<g class="late" font-size="20" font-weight="700" text-anchor="middle" style="fill:var(--on-pillar,#fff)">
+<text x="134" y="141">Strategy</text><text x="466" y="141">Architecture</text>
+<text x="466" y="473">Governance</text><text x="134" y="473">AI</text>
+</g>
+<g class="late">
+<defs>
+<radialGradient id="gl1" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFFFFF" stop-opacity=".08"/><stop offset=".62" stop-color="#E8F6FF" stop-opacity=".12"/><stop offset=".86" stop-color="#BFE3F5" stop-opacity=".38"/><stop offset="1" stop-color="#FFFFFF" stop-opacity=".78"/></radialGradient>
+<radialGradient id="gl2" cx="40%" cy="34%" r="78%"><stop offset=".55" stop-color="#0F2233" stop-opacity="0"/><stop offset="1" stop-color="#0F2233" stop-opacity=".3"/></radialGradient>
+<filter id="b1" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.4"/></filter>
+<filter id="b3" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3.2"/></filter>
+<filter id="b6" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+</defs>
+<ellipse cx="303" cy="357" rx="40" ry="7" fill="#0F2233" fill-opacity=".2" filter="url(#b6)"/>
+<circle cx="300" cy="300" r="54" fill="url(#gl1)"/>
+<circle cx="300" cy="300" r="54" fill="url(#gl2)"/>
+<ellipse cx="305" cy="338" rx="26" ry="8" fill="#FFFFFF" fill-opacity=".5" filter="url(#b3)"/>
+<circle cx="300" cy="300" r="53" fill="none" stroke="#FFFFFF" stroke-opacity=".8" stroke-width="2"/>
+<path d="M262 272 A42 42 0 0 1 292 255" fill="none" stroke="#FFFFFF" stroke-opacity=".9" stroke-width="5" stroke-linecap="round" filter="url(#b1)"/>
+<ellipse cx="276" cy="268" rx="10" ry="5" transform="rotate(-38 276 268)" fill="#FFFFFF" fill-opacity=".95" filter="url(#b1)"/>
+<path d="M340 330 A44 44 0 0 1 322 346" fill="none" stroke="#FFFFFF" stroke-opacity=".6" stroke-width="3" stroke-linecap="round" filter="url(#b1)"/>
+<ellipse cx="300" cy="302" rx="40" ry="15" fill="#FFFFFF" fill-opacity=".3" filter="url(#b6)"/>
+<text x="301" y="308" text-anchor="middle" font-size="24" font-weight="700" letter-spacing="2" fill="#0F2233">SAGAI</text>
+</g>
+</svg>

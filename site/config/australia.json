@@ -1,0 +1,512 @@
+{
+  "id": "australia",
+  "title": "Australia",
+  "region": "Choose your state or territory",
+  "fileName": "Calendar_{year}_{region}.pptx",
+  "regions": {
+    "NSW": "New South Wales",
+    "VIC": "Victoria",
+    "QLD": "Queensland",
+    "SA": "South Australia",
+    "WA": "Western Australia",
+    "TAS": "Tasmania",
+    "ACT": "Australian Capital Territory",
+    "NT": "Northern Territory"
+  },
+  "defaultRegion": "NSW",
+  "officialLinks": [
+    {
+      "label": "Fair Work Ombudsman: public holidays by state and year",
+      "url": "https://www.fairwork.gov.au/employment-conditions/public-holidays"
+    }
+  ],
+  "notes": "Each holiday lists the states that keep it (no list = all). 'byState' overrides fields for one state. type: holiday, partial (part day or regional), bank (banks only), family. extraDay: see js/holidays.js.",
+  "holidays": [
+    {
+      "id": "newyear",
+      "full": "New Year's Day",
+      "short": "New Year's Day",
+      "rule": {
+        "type": "fixed",
+        "md": "01-01"
+      },
+      "extraDay": {
+        "on": "weekend"
+      }
+    },
+    {
+      "id": "australiaday",
+      "full": "Australia Day",
+      "short": "Australia Day",
+      "rule": {
+        "type": "fixed",
+        "md": "01-26"
+      },
+      "extraDay": {
+        "on": "weekend"
+      }
+    },
+    {
+      "id": "regatta",
+      "states": [
+        "TAS"
+      ],
+      "note": "southern Tasmania",
+      "full": "Royal Hobart Regatta",
+      "short": "Hobart Regatta",
+      "rule": {
+        "type": "nthWeekday",
+        "month": 2,
+        "weekday": 1,
+        "n": 2
+      },
+      "type": "partial"
+    },
+    {
+      "id": "labourwa",
+      "states": [
+        "WA"
+      ],
+      "full": "Labour Day",
+      "short": "Labour Day",
+      "rule": {
+        "type": "nthWeekday",
+        "month": 3,
+        "weekday": 1,
+        "n": 1
+      }
+    },
+    {
+      "id": "labourvic",
+      "states": [
+        "VIC"
+      ],
+      "full": "Labour Day",
+      "short": "Labour Day",
+      "rule": {
+        "type": "nthWeekday",
+        "month": 3,
+        "weekday": 1,
+        "n": 2
+      }
+    },
+    {
+      "id": "eighthours",
+      "states": [
+        "TAS"
+      ],
+      "full": "Eight Hours Day",
+      "short": "Eight Hours Day",
+      "rule": {
+        "type": "nthWeekday",
+        "month": 3,
+        "weekday": 1,
+        "n": 2
+      }
+    },
+    {
+      "id": "adelaidecup",
+      "states": [
+        "SA"
+      ],
+      "full": "Adelaide Cup Day",
+      "short": "Adelaide Cup",
+      "rule": {
+        "type": "nthWeekday",
+        "month": 3,
+        "weekday": 1,
+        "n": 2
+      }
+    },
+    {
+      "id": "canberra",
+      "states": [
+        "ACT"
+      ],
+      "full": "Canberra Day",
+      "short": "Canberra Day",
+      "rule": {
+        "type": "nthWeekday",
+        "month": 3,
+        "weekday": 1,
+        "n": 2
+      }
+    },
+    {
+      "id": "goodfriday",
+      "full": "Good Friday",
+      "short": "Good Friday",
+      "rule": {
+        "type": "easter",
+        "offset": -2
+      }
+    },
+    {
+      "id": "eastersat",
+      "states": [
+        "NSW",
+        "VIC",
+        "QLD",
+        "SA",
+        "ACT",
+        "NT"
+      ],
+      "full": "Easter Saturday",
+      "short": "Easter Saturday",
+      "rule": {
+        "type": "easter",
+        "offset": -1
+      }
+    },
+    {
+      "id": "eastersun",
+      "full": "Easter Sunday",
+      "short": "Easter Sunday",
+      "rule": {
+        "type": "easter",
+        "offset": 0
+      }
+    },
+    {
+      "id": "eastermon",
+      "full": "Easter Monday",
+      "short": "Easter Monday",
+      "rule": {
+        "type": "easter",
+        "offset": 1
+      }
+    },
+    {
+      "id": "anzac",
+      "full": "Anzac Day",
+      "short": "Anzac Day",
+      "rule": {
+        "type": "fixed",
+        "md": "04-25"
+      },
+      "byState": {
+        "QLD": {
+          "extraDay": {
+            "on": "sunday",
+            "moves": true
+          }
+        },
+        "NT": {
+          "extraDay": {
+            "on": "sunday",
+            "moves": true
+          }
+        },
+        "WA": {
+          "extraDay": {
+            "on": "weekend"
+          }
+        },
+        "NSW": {
+          "extraDay": {
+            "on": "weekend",
+            "years": [
+              2026,
+              2027
+            ]
+          }
+        },
+        "ACT": {
+          "extraDay": {
+            "on": "weekend"
+          }
+        }
+      }
+    },
+    {
+      "id": "labourqld",
+      "states": [
+        "QLD"
+      ],
+      "full": "Labour Day",
+      "short": "Labour Day",
+      "rule": {
+        "type": "nthWeekday",
+        "month": 5,
+        "weekday": 1,
+        "n": 1
+      }
+    },
+    {
+      "id": "mayday",
+      "states": [
+        "NT"
+      ],
+      "full": "May Day",
+      "short": "May Day",
+      "rule": {
+        "type": "nthWeekday",
+        "month": 5,
+        "weekday": 1,
+        "n": 1
+      }
+    },
+    {
+      "id": "reconciliation",
+      "states": [
+        "ACT"
+      ],
+      "full": "Reconciliation Day",
+      "short": "Reconciliation Day",
+      "rule": {
+        "type": "onOrAfter",
+        "md": "05-27",
+        "weekday": 1
+      }
+    },
+    {
+      "id": "waday",
+      "states": [
+        "WA"
+      ],
+      "full": "Western Australia Day",
+      "short": "WA Day",
+      "rule": {
+        "type": "nthWeekday",
+        "month": 6,
+        "weekday": 1,
+        "n": 1
+      }
+    },
+    {
+      "id": "kings",
+      "full": "King's Birthday",
+      "short": "King's Birthday",
+      "rule": {
+        "type": "nthWeekday",
+        "month": 6,
+        "weekday": 1,
+        "n": 2
+      },
+      "byState": {
+        "QLD": {
+          "rule": {
+            "type": "nthWeekday",
+            "month": 10,
+            "weekday": 1,
+            "n": 1
+          }
+        },
+        "WA": {
+          "rule": {
+            "type": "nthWeekday",
+            "month": 9,
+            "weekday": 1,
+            "n": -1
+          },
+          "note": "some regional areas differ"
+        }
+      }
+    },
+    {
+      "id": "bankholiday",
+      "states": [
+        "NSW"
+      ],
+      "full": "Bank Holiday (banks only)",
+      "short": "Bank Holiday",
+      "rule": {
+        "type": "nthWeekday",
+        "month": 8,
+        "weekday": 1,
+        "n": 1
+      },
+      "type": "bank"
+    },
+    {
+      "id": "picnic",
+      "states": [
+        "NT"
+      ],
+      "full": "Picnic Day",
+      "short": "Picnic Day",
+      "rule": {
+        "type": "nthWeekday",
+        "month": 8,
+        "weekday": 1,
+        "n": 1
+      }
+    },
+    {
+      "id": "ekka",
+      "states": [
+        "QLD"
+      ],
+      "note": "Brisbane area",
+      "tentative": false,
+      "full": "Royal Queensland Show (Ekka)",
+      "short": "Ekka",
+      "rule": {
+        "type": "nthWeekday",
+        "month": 8,
+        "weekday": 3,
+        "n": 2
+      },
+      "type": "partial"
+    },
+    {
+      "id": "aflgf",
+      "states": [
+        "VIC"
+      ],
+      "tentative": true,
+      "full": "AFL Grand Final Friday",
+      "short": "AFL GF Friday",
+      "rule": {
+        "type": "dayBefore",
+        "days": 1,
+        "of": {
+          "type": "nthWeekday",
+          "month": 9,
+          "weekday": 6,
+          "n": -1
+        }
+      },
+      "note": "date not set yet"
+    },
+    {
+      "id": "labourautumn",
+      "states": [
+        "NSW",
+        "ACT",
+        "SA"
+      ],
+      "full": "Labour Day",
+      "short": "Labour Day",
+      "rule": {
+        "type": "nthWeekday",
+        "month": 10,
+        "weekday": 1,
+        "n": 1
+      }
+    },
+    {
+      "id": "hobartshow",
+      "states": [
+        "TAS"
+      ],
+      "type": "partial",
+      "note": "southern Tasmania",
+      "full": "Royal Hobart Show",
+      "short": "Hobart Show",
+      "rule": {
+        "type": "dayBefore",
+        "days": 2,
+        "of": {
+          "type": "nthWeekday",
+          "month": 10,
+          "weekday": 6,
+          "n": 4
+        }
+      }
+    },
+    {
+      "id": "recreation",
+      "states": [
+        "TAS"
+      ],
+      "note": "northern Tasmania",
+      "full": "Recreation Day",
+      "short": "Recreation Day",
+      "rule": {
+        "type": "nthWeekday",
+        "month": 11,
+        "weekday": 1,
+        "n": 1
+      },
+      "type": "partial"
+    },
+    {
+      "id": "melbournecup",
+      "states": [
+        "VIC"
+      ],
+      "note": "some regional areas differ",
+      "full": "Melbourne Cup Day",
+      "short": "Melbourne Cup",
+      "rule": {
+        "type": "nthWeekday",
+        "month": 11,
+        "weekday": 2,
+        "n": 1
+      }
+    },
+    {
+      "id": "christmaseve",
+      "states": [
+        "QLD",
+        "SA",
+        "NT"
+      ],
+      "note": "from 7 pm",
+      "full": "Christmas Eve",
+      "short": "Christmas Eve",
+      "rule": {
+        "type": "fixed",
+        "md": "12-24"
+      },
+      "type": "partial",
+      "byState": {
+        "QLD": {
+          "note": "from 6 pm"
+        }
+      }
+    },
+    {
+      "id": "christmas",
+      "full": "Christmas Day",
+      "short": "Christmas Day",
+      "rule": {
+        "type": "fixed",
+        "md": "12-25"
+      },
+      "extraDay": {
+        "on": "weekend"
+      }
+    },
+    {
+      "id": "boxing",
+      "full": "Boxing Day",
+      "short": "Boxing Day",
+      "rule": {
+        "type": "fixed",
+        "md": "12-26"
+      },
+      "byState": {
+        "SA": {
+          "full": "Proclamation Day",
+          "short": "Proclamation Day"
+        },
+        "TAS": {
+          "extraDay": {
+            "on": "weekend",
+            "moves": true
+          }
+        }
+      },
+      "extraDay": {
+        "on": "weekend"
+      }
+    },
+    {
+      "id": "nye",
+      "states": [
+        "SA",
+        "NT"
+      ],
+      "note": "from 7 pm",
+      "full": "New Year's Eve",
+      "short": "New Year's Eve",
+      "rule": {
+        "type": "fixed",
+        "md": "12-31"
+      },
+      "type": "partial"
+    }
+  ]
+}

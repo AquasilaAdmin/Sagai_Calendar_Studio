@@ -1,0 +1,68 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch: # "Run workflow" on the Actions page also puts the website online
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install the libraries
+        run: npm ci --ignore-scripts --no-fund
+      - name: Look for known security problems in the libraries
+        run: npm audit --audit-level=high
+      - name: Test
+        run: npm test
+      - name: Make the website
+        run: npm run build
+      - name: Look for private information in the source and the website
+        env:
+          PRIVACY_TERMS: ${{ secrets.PRIVACY_TERMS }}
+        run: node scripts/privacy-scan.js && node scripts/privacy-scan.js dist
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: dist
+
+  browsers:
+    # On a machine of its own, so that the test programs can't change the website that is published
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Make the website
+        run: npm ci --ignore-scripts --no-fund && npm run build
+      - name: Get the test browsers
+        run: |
+          npm install --no-save --ignore-scripts --no-fund playwright@1.63.0
+          npx playwright install --with-deps chromium firefox webkit
+      - name: Make a calendar in Chrome's, Firefox's and Safari's engine
+        run: |
+          for engine in chromium firefox webkit; do node tests/browser.js $engine || failed=1; done
+          exit ${failed:-0}
+
+  publish:
+    # Only when a person starts it by hand, on the main branch
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
+    needs: [build, browsers]
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

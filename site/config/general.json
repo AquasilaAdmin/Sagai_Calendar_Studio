@@ -1,0 +1,97 @@
+{
+  "id": "general",
+  "title": "General",
+  "region": "Anywhere: add your own dates",
+  "fileName": "Calendar_{year}.pptx",
+  "officialLinks": [],
+  "notes": "A few common dates, switched off. The user adds the rest.",
+  "holidays": [
+    {
+      "id": "newyearsday",
+      "type": "family",
+      "include": false,
+      "full": "New Year's Day",
+      "short": "New Year's Day",
+      "rule": {
+        "type": "fixed",
+        "md": "01-01"
+      }
+    },
+    {
+      "id": "valentinesday",
+      "type": "family",
+      "include": false,
+      "full": "Valentine's Day",
+      "short": "Valentine's Day",
+      "rule": {
+        "type": "fixed",
+        "md": "02-14"
+      }
+    },
+    {
+      "id": "easter",
+      "type": "family",
+      "include": false,
+      "full": "Easter Sunday",
+      "short": "Easter Sunday",
+      "rule": {
+        "type": "easter"
+      }
+    },
+    {
+      "id": "halloween",
+      "type": "family",
+      "include": false,
+      "full": "Halloween",
+      "short": "Halloween",
+      "rule": {
+        "type": "fixed",
+        "md": "10-31"
+      }
+    },
+    {
+      "id": "christmaseve",
+      "type": "family",
+      "include": false,
+      "full": "Christmas Eve",
+      "short": "Christmas Eve",
+      "rule": {
+        "type": "fixed",
+        "md": "12-24"
+      }
+    },
+    {
+      "id": "christmasday",
+      "type": "family",
+      "include": false,
+      "full": "Christmas Day",
+      "short": "Christmas Day",
+      "rule": {
+        "type": "fixed",
+        "md": "12-25"
+      }
+    },
+    {
+      "id": "boxingday",
+      "type": "family",
+      "include": false,
+      "full": "Boxing Day",
+      "short": "Boxing Day",
+      "rule": {
+        "type": "fixed",
+        "md": "12-26"
+      }
+    },
+    {
+      "id": "newyearseve",
+      "type": "family",
+      "include": false,
+      "full": "New Year's Eve",
+      "short": "New Year's Eve",
+      "rule": {
+        "type": "fixed",
+        "md": "12-31"
+      }
+    }
+  ]
+}

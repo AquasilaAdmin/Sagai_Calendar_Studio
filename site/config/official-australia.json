@@ -1,0 +1,175 @@
+{
+  "2027": {
+    "checked": "2026-12-22",
+    "regions": {
+      "NSW": {
+        "label": "NSW Government",
+        "url": "https://www.nsw.gov.au/about-nsw/public-holidays",
+        "days": {
+          "2027-01-01": "New Year's Day",
+          "2027-01-26": "Australia Day",
+          "2027-03-26": "Good Friday",
+          "2027-03-27": "Easter Saturday",
+          "2027-03-28": "Easter Sunday",
+          "2027-03-29": "Easter Monday",
+          "2027-04-25": "Anzac Day",
+          "2027-04-26": "Anzac Day additional day",
+          "2027-06-14": "King's Birthday",
+          "2027-08-02": "Bank Holiday (banks only)",
+          "2027-10-04": "Labour Day",
+          "2027-12-25": "Christmas Day",
+          "2027-12-26": "Boxing Day",
+          "2027-12-27": "Christmas Day additional day",
+          "2027-12-28": "Boxing Day additional day"
+        }
+      },
+      "VIC": {
+        "label": "Business Victoria",
+        "url": "https://business.vic.gov.au/business-information/public-holidays/victorian-public-holidays-2027",
+        "days": {
+          "2027-01-01": "New Year's Day",
+          "2027-01-26": "Australia Day",
+          "2027-03-08": "Labour Day",
+          "2027-03-26": "Good Friday",
+          "2027-03-27": "Easter Saturday",
+          "2027-03-28": "Easter Sunday",
+          "2027-03-29": "Easter Monday",
+          "2027-04-25": "Anzac Day",
+          "2027-06-14": "King's Birthday",
+          "2027-11-02": "Melbourne Cup",
+          "2027-12-25": "Christmas Day",
+          "2027-12-26": "Boxing Day",
+          "2027-12-27": "Christmas Day additional day",
+          "2027-12-28": "Boxing Day additional day"
+        }
+      },
+      "QLD": {
+        "label": "Queensland Government",
+        "url": "https://www.qld.gov.au/recreation/travel/holidays/public",
+        "days": {
+          "2027-01-01": "New Year's Day",
+          "2027-01-26": "Australia Day",
+          "2027-03-26": "Good Friday",
+          "2027-03-27": "Easter Saturday",
+          "2027-03-28": "Easter Sunday",
+          "2027-03-29": "Easter Monday",
+          "2027-04-26": "Anzac Day",
+          "2027-05-03": "Labour Day",
+          "2027-08-11": "Royal Queensland Show (Brisbane area)",
+          "2027-10-04": "King's Birthday",
+          "2027-12-24": "Christmas Eve, 6 pm to midnight",
+          "2027-12-25": "Christmas Day",
+          "2027-12-26": "Boxing Day",
+          "2027-12-27": "Christmas Day additional day",
+          "2027-12-28": "Boxing Day additional day"
+        }
+      },
+      "SA": {
+        "label": "SafeWork SA",
+        "url": "https://www.safework.sa.gov.au/resources/public-holidays",
+        "days": {
+          "2027-01-01": "New Year's Day",
+          "2027-01-26": "Australia Day",
+          "2027-03-08": "Adelaide Cup Day",
+          "2027-03-26": "Good Friday",
+          "2027-03-27": "Easter Saturday",
+          "2027-03-28": "Easter Sunday",
+          "2027-03-29": "Easter Monday",
+          "2027-04-25": "Anzac Day",
+          "2027-06-14": "King's Birthday",
+          "2027-10-04": "Labour Day",
+          "2027-12-24": "Christmas Eve, 7 pm to midnight",
+          "2027-12-25": "Christmas Day",
+          "2027-12-26": "Proclamation Day",
+          "2027-12-27": "Christmas Day additional day",
+          "2027-12-28": "Proclamation Day additional day",
+          "2027-12-31": "New Year's Eve, 7 pm to midnight"
+        }
+      },
+      "WA": {
+        "label": "Government of Western Australia",
+        "url": "https://www.wa.gov.au/service/employment/workplace-arrangements/public-holidays-western-australia",
+        "days": {
+          "2027-01-01": "New Year's Day",
+          "2027-01-26": "Australia Day",
+          "2027-03-01": "Labour Day",
+          "2027-03-26": "Good Friday",
+          "2027-03-28": "Easter Sunday",
+          "2027-03-29": "Easter Monday",
+          "2027-04-25": "Anzac Day",
+          "2027-04-26": "Anzac Day additional day",
+          "2027-06-07": "Western Australia Day",
+          "2027-09-27": "King's Birthday",
+          "2027-12-25": "Christmas Day",
+          "2027-12-26": "Boxing Day",
+          "2027-12-27": "Christmas Day additional day",
+          "2027-12-28": "Boxing Day additional day"
+        }
+      },
+      "TAS": {
+        "label": "WorkSafe Tasmania and Fair Work Ombudsman",
+        "url": "https://worksafe.tas.gov.au/laws/public_holidays",
+        "days": {
+          "2027-01-01": "New Year's Day",
+          "2027-01-26": "Australia Day",
+          "2027-02-08": "Royal Hobart Regatta (southern Tasmania)",
+          "2027-03-08": "Eight Hours Day",
+          "2027-03-26": "Good Friday",
+          "2027-03-28": "Easter Sunday",
+          "2027-03-29": "Easter Monday",
+          "2027-04-25": "Anzac Day",
+          "2027-06-14": "King's Birthday",
+          "2027-10-21": "Royal Hobart Show (southern Tasmania)",
+          "2027-11-01": "Recreation Day (northern Tasmania)",
+          "2027-12-25": "Christmas Day",
+          "2027-12-27": "Christmas Day additional day",
+          "2027-12-28": "Boxing Day"
+        }
+      },
+      "ACT": {
+        "label": "ACT Government",
+        "url": "https://www.act.gov.au/living-in-the-act/public-holidays-school-terms-and-daylight-savings",
+        "days": {
+          "2027-01-01": "New Year's Day",
+          "2027-01-26": "Australia Day",
+          "2027-03-08": "Canberra Day",
+          "2027-03-26": "Good Friday",
+          "2027-03-27": "Easter Saturday",
+          "2027-03-28": "Easter Sunday",
+          "2027-03-29": "Easter Monday",
+          "2027-04-25": "Anzac Day",
+          "2027-04-26": "Anzac Day additional day",
+          "2027-05-31": "Reconciliation Day",
+          "2027-06-14": "King's Birthday",
+          "2027-10-04": "Labour Day",
+          "2027-12-25": "Christmas Day",
+          "2027-12-26": "Boxing Day",
+          "2027-12-27": "Christmas Day additional day",
+          "2027-12-28": "Boxing Day additional day"
+        }
+      },
+      "NT": {
+        "label": "Northern Territory Government",
+        "url": "https://nt.gov.au/nt-public-holidays",
+        "days": {
+          "2027-01-01": "New Year's Day",
+          "2027-01-26": "Australia Day",
+          "2027-03-26": "Good Friday",
+          "2027-03-27": "Easter Saturday",
+          "2027-03-28": "Easter Sunday",
+          "2027-03-29": "Easter Monday",
+          "2027-04-26": "Anzac Day",
+          "2027-05-03": "May Day",
+          "2027-06-14": "King's Birthday",
+          "2027-08-02": "Picnic Day",
+          "2027-12-24": "Christmas Eve, 7 pm to midnight",
+          "2027-12-25": "Christmas Day",
+          "2027-12-26": "Boxing Day",
+          "2027-12-27": "Christmas Day additional day",
+          "2027-12-28": "Boxing Day additional day",
+          "2027-12-31": "New Year's Eve, 7 pm to midnight"
+        }
+      }
+    }
+  }
+}
